@@ -1,0 +1,10 @@
+project_name       = "aws-platform"
+environment        = "dev"
+aws_region         = "eu-west-1"
+aws_account_id     = "111111111111"
+terraform_role_arn = "arn:aws:iam::111111111111:role/aws-platform-terraform-dev"
+
+common_tags = {
+  CostCenter = "platform"
+  Owner      = "platform-team"
+}
